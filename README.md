@@ -51,19 +51,11 @@ There is no account, no payment, no advertising and no telemetry. Database pages
 
 ## Build it
 
-```bash
-git clone --recurse-submodules https://github.com/moovendhan-v/md2magic-obsidian
-```
-
-```bash
-npm ci && npm run setup && npm run pages && npm run build
-```
-
-The pages come from the sources of [Md2Magic](https://github.com/moovendhan-v/Md2Magic), [md2db](https://github.com/moovendhan-v/md2db) and [md2api](https://github.com/moovendhan-v/md2api), which are submodules in `products/`. `npm run test:obsidian` uses the plugin in the real Obsidian; set `OBSIDIAN` to the path of the program.
+The plugin is made in [Md2Magic](https://github.com/moovendhan-v/Md2Magic/tree/main/apps/obsidian), in `apps/obsidian`, and issues and pull requests go there too. This repository holds its releases, because Obsidian installs the plugin from here.
 
 ## Updates
 
-Every day, a [GitHub job](.github/workflows/update.yml) takes the newest Md2Magic, md2db and md2api. When that changes the plugin, it is tested in Obsidian and released with the next version.
+Every day, a [GitHub job](.github/workflows/release.yml) builds the plugin from the newest Md2Magic. When that changes the plugin, it is tested in Obsidian and released with the next version.
 
 ## Licence
 
