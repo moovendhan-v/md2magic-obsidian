@@ -1,9 +1,0 @@
-[submodule "products/Md2Magic"]
-	path = products/Md2Magic
-	url = https://github.com/moovendhan-v/Md2Magic
-[submodule "products/md2db"]
-	path = products/md2db
-	url = https://github.com/moovendhan-v/md2db
-[submodule "products/md2api"]
-	path = products/md2api
-	url = https://github.com/moovendhan-v/md2api
