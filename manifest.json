@@ -1,7 +1,7 @@
 {
   "id": "md-to-magic",
   "name": "Md2Magic",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "minAppVersion": "1.7.2",
   "description": "Present slides, animated architecture diagrams, database docs and API docs from the files in your vault, and let a note read itself aloud.",
   "author": "Moovendhan V",
